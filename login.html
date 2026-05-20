@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dendaz Music | Login</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* ======================================================
+RESET
+====================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0f5c66;
+    color:#fff;
+}
+
+/* ======================================================
+LOGIN WRAPPER
+====================================================== */
+
+.login-wrapper{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:140px 20px 80px;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.75)),
+    url('images/studio-bg.jpg') center/cover no-repeat;
+}
+
+/* ======================================================
+CARD
+====================================================== */
+
+.login-card{
+    width:100%;
+    max-width:500px;
+
+    background:rgba(23,109,119,0.65);
+    border:1px solid rgba(255,255,255,0.08);
+    backdrop-filter:blur(14px);
+
+    border-radius:28px;
+    padding:50px;
+
+    box-shadow:0 20px 60px rgba(0,0,0,0.35);
+}
+
+/* ======================================================
+HEADER
+====================================================== */
+
+.login-icon{
+    font-size:42px;
+    color:#f5d442;
+    margin-bottom:20px;
+}
+
+.login-title{
+    font-size:2.6rem;
+    font-weight:900;
+    letter-spacing:2px;
+}
+
+.login-title span{
+    color:#f5d442;
+}
+
+.login-sub{
+    margin-top:15px;
+    opacity:0.85;
+    line-height:1.7;
+    font-size:14px;
+}
+
+/* ======================================================
+FORM
+====================================================== */
+
+form{
+    margin-top:35px;
+}
+
+.input-group{
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-size:13px;
+    letter-spacing:1px;
+    opacity:0.85;
+}
+
+input{
+    width:100%;
+    padding:15px 16px;
+
+    border-radius:14px;
+    border:1px solid rgba(255,255,255,0.12);
+
+    background:rgba(0,0,0,0.25);
+    color:#fff;
+
+    outline:none;
+    transition:0.25s;
+}
+
+input:focus{
+    border-color:#f5d442;
+}
+
+/* ======================================================
+BUTTON
+====================================================== */
+
+.login-btn{
+    width:100%;
+    padding:15px;
+
+    margin-top:10px;
+
+    border:none;
+    border-radius:14px;
+
+    background:#f5d442;
+    color:#000;
+
+    font-weight:900;
+    cursor:pointer;
+
+    transition:0.25s;
+}
+
+.login-btn:hover{
+    transform:translateY(-4px);
+}
+
+/* ======================================================
+EXTRA LINKS
+====================================================== */
+
+.login-footer{
+    margin-top:25px;
+    text-align:center;
+    font-size:14px;
+    opacity:0.9;
+}
+
+.login-footer a{
+    color:#f5d442;
+    text-decoration:none;
+    font-weight:700;
+}
+
+/* ======================================================
+SMALL ANIMATION
+====================================================== */
+
+.login-card{
+    animation:fadeUp 0.7s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        transform:translateY(25px);
+        opacity:0;
+    }
+    to{
+        transform:translateY(0);
+        opacity:1;
+    }
+}
+
+/* ======================================================
+RESPONSIVE
+====================================================== */
+
+@media(max-width:600px){
+
+    .login-card{
+        padding:35px;
+    }
+
+    .login-title{
+        font-size:2.1rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+
+<div class="login-wrapper">
+
+    <div class="login-card">
+
+        <div class="login-icon">
+            <i class="fas fa-user-lock"></i>
+        </div>
+
+        <div class="login-title">
+            CLIENT <span>LOGIN</span>
+        </div>
+
+        <div class="login-sub">
+            Log in to access your Dendaz Music dashboard, uploads,
+            and mastering projects.
+        </div>
+
+        <form>
+
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" placeholder="your@email.com" required>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" placeholder="••••••••" required>
+            </div>
+
+            <button class="login-btn" type="submit">
+                SIGN IN
+            </button>
+
+        </form>
+
+        <div class="login-footer">
+            Don’t have an account?
+            <a href="request.html">Request access</a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

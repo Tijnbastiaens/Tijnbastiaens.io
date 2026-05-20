@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dendaz Music | Studio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* ======================================================
+RESET
+====================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0f5c66;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* ======================================================
+COLORS
+====================================================== */
+
+:root{
+    --main:#0f5c66;
+    --card:#176d77;
+    --dark:#0b1f23;
+    --yellow:#f5d442;
+}
+
+/* ======================================================
+GLOBAL
+====================================================== */
+
+.container{
+    max-width:1450px;
+    margin:auto;
+}
+
+section{
+    padding:120px 40px;
+}
+
+.section-tag{
+    color:var(--yellow);
+    letter-spacing:3px;
+    font-size:13px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.section-title{
+    font-size:5rem;
+    line-height:0.9;
+    margin-bottom:35px;
+}
+
+/* ======================================================
+NAVBAR
+====================================================== */
+
+#navbar-container{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:999;
+}
+
+/* ======================================================
+HERO
+====================================================== */
+
+.hero{
+    min-height:70vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)),
+    url('images/studio.jpg') center/cover no-repeat;
+    display:flex;
+    align-items:center;
+}
+
+.hero-content{
+    max-width:1450px;
+    margin:auto;
+    padding:160px 40px 80px;
+}
+
+.hero h1{
+    font-size:6rem;
+    line-height:1;
+}
+
+.hero h1 span{
+    color:var(--yellow);
+}
+
+.hero p{
+    max-width:900px;
+    margin-top:25px;
+    line-height:2;
+    opacity:0.92;
+}
+
+/* ======================================================
+TEXT BLOCKS
+====================================================== */
+
+.text-block{
+    max-width:1000px;
+    line-height:2.2;
+    opacity:0.92;
+    margin-top:30px;
+}
+
+/* ======================================================
+GEAR GRID
+====================================================== */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(320px, 1fr));
+    gap:30px;
+    margin-top:60px;
+}
+
+.card{
+    background:var(--card);
+    padding:35px;
+    border-radius:28px;
+    border:1px solid rgba(255,255,255,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:var(--yellow);
+    margin-bottom:15px;
+}
+
+.card ul{
+    list-style:none;
+    line-height:1.9;
+    opacity:0.95;
+}
+
+.card ul li{
+    margin-bottom:8px;
+}
+
+/* ======================================================
+WORKFLOW SECTION
+====================================================== */
+
+.workflow{
+    background:#13535b;
+}
+
+.workflow-box{
+    background:var(--card);
+    padding:45px;
+    border-radius:30px;
+    margin-top:60px;
+    line-height:2;
+    opacity:0.95;
+}
+
+/* ======================================================
+QUOTE STYLE BLOCK
+====================================================== */
+
+.quote{
+    text-align:center;
+    font-size:2rem;
+    line-height:1.8;
+    max-width:900px;
+    margin:auto;
+    font-weight:300;
+}
+
+.quote span{
+    color:var(--yellow);
+}
+
+/* ======================================================
+FOOTER
+====================================================== */
+
+footer{
+    background:var(--dark);
+    padding:90px 40px 40px;
+}
+
+.footer-grid{
+    max-width:1450px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr 1fr;
+    gap:50px;
+}
+
+.footer-logo{
+    font-size:2rem;
+    font-weight:900;
+}
+
+.footer-logo span{
+    color:var(--yellow);
+}
+
+.footer-column h3{
+    color:var(--yellow);
+    margin-bottom:25px;
+}
+
+.footer-column ul{
+    list-style:none;
+}
+
+.footer-column li{
+    margin-bottom:15px;
+}
+
+.footer-column a{
+    color:#fff;
+    text-decoration:none;
+}
+
+/* ======================================================
+RESPONSIVE
+====================================================== */
+
+@media(max-width:900px){
+
+.hero h1{
+    font-size:3.5rem;
+}
+
+.section-title{
+    font-size:3rem;
+}
+
+.footer-grid{
+    grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div id="navbar-container"></div>
+
+<!-- HERO -->
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="section-tag">STUDIO</div>
+
+<h1>
+THE<br>
+<span>HYBRID</span><br>
+WORKFLOW
+</h1>
+
+<p>
+In a world of digital perfection, there is something unique and irreplaceable about analogue gear.
+Our hybrid studio is built around the philosophy that music should be felt, not just heard.
+</p>
+
+</div>
+
+</section>
+
+<!-- TEXT -->
+<section>
+
+<div class="container">
+
+<div class="section-tag">PHILOSOPHY</div>
+
+<h2 class="section-title">
+ANALOGUE<br>
+SOUL
+</h2>
+
+<div class="text-block">
+
+Mastering through an analogue signal path isn't about chasing perfection—it’s about finding the soul of your track.
+
+While digital tools offer precision, our high-end outboard gear adds harmonic richness, natural glue and air that software struggles to replicate.
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GEAR -->
+<section>
+
+<div class="container">
+
+<div class="section-tag">STUDIO GEAR</div>
+
+<h2 class="section-title">
+OUR<br>
+SETUP
+</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>DAW</h3>
+<ul>
+<li>Steinberg WaveLab Mastering</li>
+<li>Apple Logic Pro</li>
+<li>Ableton Live</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Monitoring</h3>
+<ul>
+<li>PMC IB-1SAIII Stereo</li>
+<li>Genelec “The Ones” 7.1.4</li>
+<li>Antelope Satori R4S</li>
+<li>TC Electronic Clarity M</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Mastering Gear</h3>
+<ul>
+<li>Antelope Pure2 DAC</li>
+<li>Lynx Hilo DAC</li>
+<li>Flock Audio Patch</li>
+<li>Dutch Audio Insert Machine</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Outboard Gear</h3>
+<ul>
+<li>Neve Portico II MBP</li>
+<li>TubeTech</li>
+<li>API / SSL / Avalon</li>
+<li>Thermionic Culture</li>
+<li>Elysia / Dangerous Audio</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- WORKFLOW -->
+<section class="workflow">
+
+<div class="container">
+
+<div class="section-tag">WORKFLOW</div>
+
+<h2 class="section-title">
+MASTERING<br>
+PROCESS
+</h2>
+
+<div class="workflow-box">
+
+The mastering process begins with digital surgical EQ to remove problematic frequencies and resonances.
+
+Once the track is cleaned, the signal is sent through analogue hardware where tube compressors add warmth and glue.
+
+Passive EQs add musical top-end shimmer, while high-end limiters and true-peak metering ensure LUFS compliance without destroying dynamics.
+
+The goal is simple: combine analogue soul with digital precision to achieve a radio-ready, emotionally powerful master.
+
+</div>
+
+</div>
+
+</section>
+
+<!-- QUOTE -->
+<section>
+
+<div class="container">
+
+<div class="quote">
+
+“Music is not about perfection — it’s about <span>emotion</span>, depth and character.”
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+<div class="footer-grid">
+
+<div>
+<div class="footer-logo">DENDAZ<span>.</span></div>
+<p style="margin-top:25px;">Mixing • Mastering • Recording</p>
+</div>
+
+<div class="footer-column">
+<h3>Navigation</h3>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Studio</a></li>
+<li><a href="#">Pricing</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</div>
+
+<div class="footer-column">
+<h3>Contact</h3>
+<ul>
+<li>frank@dendaz.be</li>
+<li>+32 492 12 73 40</li>
+<li>Belgium</li>
+</ul>
+</div>
+
+<div class="footer-column">
+<h3>Follow</h3>
+<ul>
+<li><a href="#">Instagram</a></li>
+<li><a href="#">YouTube</a></li>
+<li><a href="#">Facebook</a></li>
+</ul>
+</div>
+
+</div>
+
+</footer>
+
+<!-- NAVBAR FETCH -->
+<script>
+fetch('navbar.html')
+.then(res => res.text())
+.then(data => {
+    document.getElementById('navbar-container').innerHTML = data;
+});
+</script>
+
+</body>
+</html>

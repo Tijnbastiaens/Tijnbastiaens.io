@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dendaz Music | Pricing</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* ======================================================
+RESET
+====================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0f5c66;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* ======================================================
+COLORS
+====================================================== */
+
+:root{
+    --main:#0f5c66;
+    --card:#176d77;
+    --dark:#0b1f23;
+    --yellow:#f5d442;
+    --white:#ffffff;
+    --border:rgba(255,255,255,0.08);
+}
+
+/* ======================================================
+GLOBAL
+====================================================== */
+
+.container{
+    max-width:1450px;
+    margin:auto;
+}
+
+section{
+    padding:120px 40px;
+}
+
+.section-tag{
+    color:var(--yellow);
+    letter-spacing:3px;
+    font-size:13px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.section-title{
+    font-size:5rem;
+    line-height:0.9;
+    margin-bottom:35px;
+}
+
+.section-text{
+    max-width:850px;
+    line-height:2;
+    opacity:0.92;
+}
+
+/* ======================================================
+NAVBAR
+====================================================== */
+
+.nav-placeholder{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:999;
+}
+
+/* ======================================================
+HERO
+====================================================== */
+
+.pricing-hero{
+    min-height:70vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.72), rgba(0,0,0,0.82)),
+    url('images/pricehero.jpg') center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    text-align:center;
+}
+
+.pricing-hero-content{
+    max-width:1000px;
+    margin:auto;
+    padding:180px 20px 100px;
+}
+
+.pricing-hero h1{
+    font-size:6rem;
+    line-height:0.9;
+    margin-bottom:30px;
+}
+
+.pricing-hero h1 span{
+    color:var(--yellow);
+}
+
+.pricing-hero p{
+    line-height:2;
+    opacity:0.92;
+    font-size:1.1rem;
+}
+
+/* ======================================================
+PRICING CARDS
+====================================================== */
+
+.pricing-section{
+    background:#13535b;
+}
+
+.pricing-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+    gap:35px;
+    margin-top:70px;
+}
+
+.pricing-card{
+    background:var(--card);
+    border-radius:30px;
+    padding:45px;
+    border:1px solid rgba(255,255,255,0.08);
+    transition:0.3s;
+    position:relative;
+    overflow:hidden;
+}
+
+.pricing-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 40px rgba(0,0,0,0.35);
+}
+
+.pricing-card i{
+    font-size:45px;
+    color:var(--yellow);
+    margin-bottom:25px;
+}
+
+.pricing-card h3{
+    font-size:2rem;
+    margin-bottom:15px;
+}
+
+.price{
+    font-size:3rem;
+    font-weight:900;
+    color:var(--yellow);
+    margin-bottom:25px;
+}
+
+.price small{
+    font-size:1rem;
+    color:#fff;
+}
+
+.pricing-card ul{
+    list-style:none;
+    margin-top:30px;
+}
+
+.pricing-card li{
+    margin-bottom:18px;
+    display:flex;
+    align-items:flex-start;
+    gap:15px;
+    line-height:1.7;
+}
+
+.pricing-card li i{
+    font-size:16px;
+    margin-top:6px;
+}
+
+/* ======================================================
+TURNAROUND
+====================================================== */
+
+.turnaround{
+    background:#0d3d44;
+}
+
+.turnaround-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+    margin-top:60px;
+}
+
+.turn-card{
+    background:var(--card);
+    border-radius:28px;
+    padding:40px;
+    text-align:center;
+}
+
+.turn-card h3{
+    font-size:2rem;
+    margin-bottom:15px;
+}
+
+.turn-card p{
+    line-height:1.9;
+}
+
+.turn-price{
+    color:var(--yellow);
+    font-size:2.5rem;
+    margin:25px 0;
+    font-weight:900;
+}
+
+/* ======================================================
+ATMOS SECTION
+====================================================== */
+
+.atmos-section{
+    background:
+    linear-gradient(rgba(0,0,0,0.72), rgba(0,0,0,0.82)),
+    url('images/dolby.jpg') center/cover no-repeat;
+}
+
+.atmos-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.atmos-image img{
+    width:100%;
+    border-radius:35px;
+}
+
+.atmos-box{
+    background:rgba(23,109,119,0.85);
+    padding:45px;
+    border-radius:30px;
+    border:1px solid rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+}
+
+.atmos-box h3{
+    font-size:2.5rem;
+    margin-bottom:20px;
+}
+
+.atmos-box p{
+    line-height:2;
+    margin-bottom:25px;
+}
+
+.atmos-price{
+    color:var(--yellow);
+    font-size:3rem;
+    font-weight:900;
+}
+
+/* ======================================================
+CTA
+====================================================== */
+
+.cta{
+    text-align:center;
+}
+
+.cta h2{
+    font-size:5rem;
+    line-height:0.9;
+    margin-bottom:30px;
+}
+
+.cta h2 span{
+    color:var(--yellow);
+}
+
+.cta p{
+    max-width:850px;
+    margin:auto;
+    line-height:2;
+    opacity:0.92;
+    margin-bottom:45px;
+}
+
+.btn{
+    min-width:240px;
+    height:65px;
+    border:none;
+    border-radius:14px;
+    cursor:pointer;
+    font-weight:bold;
+    background:var(--yellow);
+    color:#000;
+    font-size:1rem;
+    transition:0.25s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+/* ======================================================
+FOOTER
+====================================================== */
+
+footer{
+    background:var(--dark);
+    padding:90px 40px 40px;
+}
+
+.footer-grid{
+    max-width:1450px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr 1fr;
+    gap:50px;
+}
+
+.footer-logo{
+    font-size:2rem;
+    font-weight:900;
+}
+
+.footer-logo span{
+    color:var(--yellow);
+}
+
+.footer-column h3{
+    color:var(--yellow);
+    margin-bottom:25px;
+}
+
+.footer-column ul{
+    list-style:none;
+}
+
+.footer-column li{
+    margin-bottom:15px;
+}
+
+.footer-column a{
+    color:#fff;
+    text-decoration:none;
+}
+
+.socials{
+    display:flex;
+    gap:15px;
+}
+
+.socials a{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#176d77;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+    transition:0.25s;
+}
+
+.socials a:hover{
+    background:var(--yellow);
+    color:#000;
+}
+
+.footer-bottom{
+    max-width:1450px;
+    margin:auto;
+    margin-top:60px;
+    border-top:1px solid rgba(255,255,255,0.08);
+    padding-top:25px;
+    text-align:center;
+    opacity:0.7;
+}
+
+/* ======================================================
+RESPONSIVE
+====================================================== */
+
+@media(max-width:1100px){
+
+    .atmos-grid{
+        grid-template-columns:1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:850px){
+
+    .pricing-hero h1,
+    .section-title,
+    .cta h2{
+        font-size:3rem;
+    }
+
+    section{
+        padding:100px 20px;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ======================================================
+FETCH NAVBAR
+====================================================== -->
+
+<div class="nav-placeholder" id="navbar"></div>
+
+<script>
+fetch('navbar.html')
+.then(res => res.text())
+.then(data => {
+    document.getElementById('navbar').innerHTML = data;
+});
+</script>
+
+<!-- ======================================================
+HERO
+====================================================== -->
+
+<section class="pricing-hero">
+
+<div class="pricing-hero-content">
+
+<div class="section-tag">
+PROFESSIONAL AUDIO PRICING
+</div>
+
+<h1>
+STUDIO<br>
+<span>PRICING</span>
+</h1>
+
+<p>
+Transparent professional pricing for mastering,
+mixing, Dolby Atmos and full production services.
+Built for artists, labels and producers who demand
+industry-level quality.
+</p>
+
+</div>
+
+</section>
+
+<!-- ======================================================
+MASTERING
+====================================================== -->
+
+<section class="pricing-section">
+
+<div class="container">
+
+<div class="section-tag">
+MASTERING SERVICES
+</div>
+
+<h2 class="section-title">
+MASTERING<br>
+PACKAGES
+</h2>
+
+<div class="pricing-grid">
+
+<div class="pricing-card">
+
+<i class="fas fa-compact-disc"></i>
+
+<h3>Stereo Mastering</h3>
+
+<div class="price">
+€45 <small>/ song excl. VAT</small>
+</div>
+
+<ul>
+<li><i class="fas fa-check"></i> Apple Digital Master</li>
+<li><i class="fas fa-check"></i> 24bit 48kHz WAV-file</li>
+<li><i class="fas fa-check"></i> 320 kbps MP3</li>
+<li><i class="fas fa-check"></i> Revisions included</li>
+</ul>
+
+</div>
+
+<div class="pricing-card">
+
+<i class="fas fa-sliders"></i>
+
+<h3>Pro Stereo Mastering</h3>
+
+<div class="price">
+€75 <small>/ song excl. VAT</small>
+</div>
+
+<ul>
+<li><i class="fas fa-check"></i> Apple Digital Master</li>
+<li><i class="fas fa-check"></i> Streaming / Video Master</li>
+<li><i class="fas fa-check"></i> 24bit 48kHz WAV-file</li>
+<li><i class="fas fa-check"></i> Premium detailed processing</li>
+</ul>
+
+</div>
+
+<div class="pricing-card">
+
+<i class="fas fa-layer-group"></i>
+
+<h3>STEM Mastering</h3>
+
+<div class="price">
+€45 <small>/ track excl. VAT</small>
+</div>
+
+<ul>
+<li><i class="fas fa-check"></i> Fine-tuned mastering</li>
+<li><i class="fas fa-check"></i> Better drum punch</li>
+<li><i class="fas fa-check"></i> Bass & vocal corrections</li>
+<li><i class="fas fa-check"></i> Phase issue corrections</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ======================================================
+MIXING
+====================================================== -->
+
+<section>
+
+<div class="container">
+
+<div class="section-tag">
+MIXING & MASTERING
+</div>
+
+<h2 class="section-title">
+FULL<br>
+PRODUCTION
+</h2>
+
+<div class="pricing-grid">
+
+<div class="pricing-card">
+
+<i class="fas fa-wave-square"></i>
+
+<h3>Mixing & Mastering Basic</h3>
+
+<div class="price">
+€345 <small>excl. VAT</small>
+</div>
+
+<ul>
+<li><i class="fas fa-check"></i> Stereo Mastering Included</li>
+<li><i class="fas fa-check"></i> ADM 24bit 48kHz WAV</li>
+<li><i class="fas fa-check"></i> 320kbps MP3</li>
+<li><i class="fas fa-check"></i> Up to 25 tracks</li>
+<li><i class="fas fa-check"></i> +25 tracks = +€100</li>
+</ul>
+
+</div>
+
+<div class="pricing-card">
+
+<i class="fas fa-file-audio"></i>
+
+<h3>Extra Versions</h3>
+
+<div class="price">
+€15 <small>/ version excl. VAT</small>
+</div>
+
+<ul>
+<li><i class="fas fa-check"></i> Instrumental Version</li>
+<li><i class="fas fa-check"></i> Extended Version</li>
+<li><i class="fas fa-check"></i> Vocal-only Version</li>
+<li><i class="fas fa-check"></i> Multitrack Versions</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ======================================================
+TURNAROUND
+====================================================== -->
+
+<section class="turnaround">
+
+<div class="container">
+
+<div class="section-tag">
+TURNAROUND SPEEDS
+</div>
+
+<h2 class="section-title">
+DELIVERY<br>
+OPTIONS
+</h2>
+
+<div class="turnaround-grid">
+
+<div class="turn-card">
+
+<h3>BASIC</h3>
+
+<div class="turn-price">
+5-7 Days
+</div>
+
+<p>
+Standard professional turnaround included
+with all regular mastering sessions.
+</p>
+
+</div>
+
+<div class="turn-card">
+
+<h3>FAST</h3>
+
+<div class="turn-price">
++ €45
+</div>
+
+<p>
+48-hour priority delivery
+for urgent projects.
+</p>
+
+</div>
+
+<div class="turn-card">
+
+<h3>URGENT</h3>
+
+<div class="turn-price">
++ €75
+</div>
+
+<p>
+24-hour turnaround pending
+availability confirmation.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ======================================================
+DOLBY ATMOS
+====================================================== -->
+
+<section class="atmos-section">
+
+<div class="container">
+
+<div class="atmos-grid">
+
+<div class="atmos-image">
+<img src="images/atmos.png" alt="Dolby Atmos">
+</div>
+
+<div class="atmos-box">
+
+<div class="section-tag">
+IMMERSIVE AUDIO
+</div>
+
+<h3>Dolby Atmos Services</h3>
+
+<p>
+Professional immersive audio mixing and mastering
+for Dolby Atmos 9.1.4 or lower using ADM Broadcast
+Wave Format workflows.
+</p>
+
+<div class="atmos-price">
+€175
+</div>
+
+<p style="margin-top:15px;">
+Mastering Dolby Atmos
+</p>
+
+<hr style="margin:30px 0;border-color:rgba(255,255,255,0.08);">
+
+<div class="atmos-price">
+€600
+</div>
+
+<p style="margin-top:15px;">
+Mixing & Mastering Dolby Atmos<br>
+Up to 50 tracks in one project
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ======================================================
+CTA
+====================================================== -->
+
+<section class="cta">
+
+<div class="container">
+
+<h2>
+READY TO<br>
+UPGRADE<br>
+<span>YOUR SOUND?</span>
+</h2>
+
+<p>
+Book your mastering or mixing session today
+and bring your music to professional industry standards.
+</p>
+
+<button class="btn">
+START YOUR PROJECT
+</button>
+
+</div>
+
+</section>
+
+<!-- ======================================================
+FOOTER
+====================================================== -->
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+
+<div class="footer-logo">
+DENDAZ<span>.</span>
+</div>
+
+<p style="margin-top:25px;line-height:1.9;opacity:0.9;">
+Mixing • Mastering • Recording • Dolby Atmos
+</p>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Navigation</h3>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Pricing</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Contact</h3>
+
+<ul>
+<li>frank@dendaz.be</li>
+<li>+32 492 12 73 40</li>
+<li>Belgium</li>
+</ul>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Follow</h3>
+
+<div class="socials">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+© 2026 Dendaz Music — All Rights Reserved
+</div>
+
+</footer>
+
+</body>
+</html>
